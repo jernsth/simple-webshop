@@ -12,8 +12,8 @@ import org.springframework.web.bind.annotation.RestController;
 
 import dev.jernsth.webshop.entity.Product;
 import dev.jernsth.webshop.repository.ProductRepository;
-import dev.jernsth.webshop.exception.ProductNotFoundException;
-import dev.jernsth.webshop.exception.ProductNotFoundAdvice;
+import dev.jernsth.webshop.exception.EntityNotFoundException;
+import dev.jernsth.webshop.exception.EntityNotFoundAdvice;
 
 @RestController
 public class ProductController {
@@ -36,7 +36,7 @@ public class ProductController {
     @GetMapping("/products/{id}")
     Product one(@PathVariable Long id) {
       return repository.findById(id)
-        .orElseThrow(() -> new ProductNotFoundException(id));
+        .orElseThrow(() -> new EntityNotFoundException(id));
     }
 
     @PutMapping("/products/{id}")

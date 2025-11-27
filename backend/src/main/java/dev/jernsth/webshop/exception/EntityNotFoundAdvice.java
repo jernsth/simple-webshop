@@ -6,11 +6,11 @@ import org.springframework.web.bind.annotation.ResponseStatus;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
 
 @RestControllerAdvice
-public class ProductNotFoundAdvice {
+public class EntityNotFoundAdvice {
 
-  @ExceptionHandler(ProductNotFoundException.class)
+  @ExceptionHandler(EntityNotFoundException.class)
   @ResponseStatus(HttpStatus.NOT_FOUND)
-  String productNotFoundHandler(ProductNotFoundException ex) {
+  String entityNotFoundHandler(EntityNotFoundException ex) {
     return ex.getMessage();
   }
 }
