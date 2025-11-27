@@ -1,0 +1,8 @@
+/home/mortsen/Documents/project/simple-webshop/backend/src/main/java/dev/jernsth/webshop/WebshopApplication.java
+/home/mortsen/Documents/project/simple-webshop/backend/src/main/java/dev/jernsth/webshop/controller/ProductController.java
+/home/mortsen/Documents/project/simple-webshop/backend/src/main/java/dev/jernsth/webshop/entity/Category.java
+/home/mortsen/Documents/project/simple-webshop/backend/src/main/java/dev/jernsth/webshop/entity/Product.java
+/home/mortsen/Documents/project/simple-webshop/backend/src/main/java/dev/jernsth/webshop/exception/ProductNotFoundAdvice.java
+/home/mortsen/Documents/project/simple-webshop/backend/src/main/java/dev/jernsth/webshop/exception/ProductNotFoundException.java
+/home/mortsen/Documents/project/simple-webshop/backend/src/main/java/dev/jernsth/webshop/repository/CategoryRepository.java
+/home/mortsen/Documents/project/simple-webshop/backend/src/main/java/dev/jernsth/webshop/repository/ProductRepository.java

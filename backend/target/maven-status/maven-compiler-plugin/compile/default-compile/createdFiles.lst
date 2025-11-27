@@ -1,0 +1,8 @@
+dev/jernsth/webshop/controller/ProductController.class
+dev/jernsth/webshop/exception/ProductNotFoundException.class
+dev/jernsth/webshop/repository/ProductRepository.class
+dev/jernsth/webshop/entity/Category.class
+dev/jernsth/webshop/repository/CategoryRepository.class
+dev/jernsth/webshop/entity/Product.class
+dev/jernsth/webshop/WebshopApplication.class
+dev/jernsth/webshop/exception/ProductNotFoundAdvice.class
